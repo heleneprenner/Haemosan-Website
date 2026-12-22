@@ -969,7 +969,7 @@ p, li { text-wrap: pretty; }
 /* ---------- Karriere: Fotoband ---------- */
 .kr-photo { margin-top: clamp(2.5rem, 5vw, 4rem); margin-bottom: clamp(3.5rem, 7vw, 6rem); }
 .kr-photo .media { aspect-ratio: 21 / 9; border-radius: 22px; }
-.kr-photo .media img { object-position: 50% 30%; }
+.kr-photo .media img { object-position: 50% 18%; }
 @media (max-width: 700px) { .kr-photo .media { aspect-ratio: 4 / 3; border-radius: 16px; } }
 
 /* ---------- Life Science: vier Leistungsfelder ---------- */
