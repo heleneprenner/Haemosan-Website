@@ -926,3 +926,16 @@ p, li { text-wrap: pretty; }
 @media (max-width: 700px) { .bd-steps, .bd-pair, .bd-type, .bd-rules { grid-template-columns: 1fr; } .bd-swatches { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 460px) { .bd-areas, .bd-rulesgrid { grid-template-columns: 1fr; } .logo-switch .lsw-more { padding: .5rem .6rem; } }
 .logo-switch .lsw-more { display: flex; align-items: center; min-height: 36px; white-space: nowrap; line-height: 1; border-left: 0; box-shadow: -1px 0 0 var(--line); }
+
+/* Markenseite: weitere Möglichkeiten (A1/A2) */
+.bd-alt .bd-stage svg { max-width: 100%; }
+.bd-pair.bd-alt .bd-stage { min-height: 200px; padding: clamp(1.5rem, 4vw, 3rem); }
+.bd-pair.bd-alt .bd-stage svg { max-width: 440px; }
+.bd-stage.bd-dark { background: #0c0e10; border-color: #0c0e10; }
+.bd-areas.bd-alt .bd-stage { min-height: 120px; padding: 1.25rem; }
+.bd-why { max-width: 66ch; margin-top: 1rem; }
+.bd-compare { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1rem, 2vw, 1.5rem); margin-top: clamp(2.5rem, 5vw, 3.5rem); }
+.bd-compare > div { border-top: 2px solid var(--ink); padding-top: 1rem; }
+.bd-compare h4 { margin: 0 0 .35rem; font-size: 1.05rem; }
+.bd-compare p { margin: 0; color: var(--ink-2); }
+@media (max-width: 700px) { .bd-compare { grid-template-columns: 1fr; } }
