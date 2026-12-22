@@ -995,3 +995,8 @@ p, li { text-wrap: pretty; }
 @media (max-width: 600px) { .lb-link { margin-left: 0; } }
 #support .grid > div { min-width: 0; overflow-wrap: break-word; }
 @media (max-width: 700px) { #support .grid > div { grid-column: 1 / -1 !important; } }
+.bt-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: clamp(1.25rem, 4vw, 3.5rem); }
+.bt-list li { display: flex; align-items: center; gap: .9rem; }
+.bt-name { font-weight: 650; font-size: 1.2rem; letter-spacing: -0.01em; color: var(--ink); }
+.bt-share { font-size: .8rem; color: var(--ink-3); border: 1px solid var(--line); border-radius: 999px; padding: .2rem .6rem; white-space: nowrap; }
+@media (max-width: 600px) { .bt-list { flex-direction: column; align-items: flex-start; } }
