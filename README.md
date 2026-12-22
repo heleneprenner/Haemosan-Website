@@ -13,6 +13,7 @@ Claim: **Qualität mit Haltung.**
 | `training.html` | Management-Training |
 | `gaeste.html` | Gäste & Räume im Geigenhof |
 | `marken.html` | Markenentwicklung: Logo, Pride-Varianten, CI-Vorschlag |
+| `karriere.html` | Karriere: Ein Hafen für Talente, Initiativbewerbung |
 | `impressum.html`, `datenschutz.html`, `agb.html` | Rechtliches |
 
 ## Technik
@@ -31,7 +32,8 @@ Unten links gibt es einen Umschalter für die Logo-Varianten (Alt, Alt Pride, Ne
 
 ## Offene Punkte vor dem Livegang
 
-- Impressum: Firmenbuchnummer, Firmenbuchgericht, UID-Nummer und Kammer ergänzen (gelb markiert).
+- Impressum: FN und UID laut Creditreform/FirmenABC eingetragen; Firmenbuchgericht und Gewerbebehörde aus dem Standort abgeleitet, bitte bestätigen.
+- Canonical-Links zeigen auf heleneprenner.github.io; beim Umzug auf die echte Domain anpassen und 301-Weiterleitungen der alten URLs einrichten.
 - Datenschutzerklärung rechtlich prüfen lassen (derzeit Entwurf).
 - Preise und Termine für Trainings und IT-Leistungen bestätigen.
 - Markenentwicklung (`marken.html`) ist ein Vorschlag zur Diskussion.
