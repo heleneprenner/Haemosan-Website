@@ -1008,3 +1008,6 @@ p, li { text-wrap: pretty; }
 .bt-main .lb-link { display: inline-block; margin: .9rem 0 0; }
 .bt-side { display: flex; align-items: center; gap: .9rem; padding-top: .35rem; }
 @media (max-width: 900px) { .bt-band { grid-template-columns: 1fr; } .bt-side { padding-top: 1rem; border-top: 1px solid var(--line); } }
+.bt-seibert img { display: block; width: clamp(96px, 9vw, 120px); height: auto; }
+.bt-side { flex-direction: column; align-items: flex-start; gap: .6rem; }
+.bt-legal { margin: 0; display: flex; align-items: center; gap: .6rem; font-size: .9rem; color: var(--ink-2); white-space: nowrap; }
