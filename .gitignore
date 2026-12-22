@@ -1,0 +1,26 @@
+# Nur die fertige Website ins Repo; alles andere (Entwürfe, Rohbilder, Notizen) bleibt lokal.
+/*
+!/.gitignore
+!/README.md
+!/index.html
+!/life-science.html
+!/it.html
+!/training.html
+!/gaeste.html
+!/marken.html
+!/impressum.html
+!/datenschutz.html
+!/agb.html
+!/assets/
+/assets/*
+!/assets/css/
+!/assets/fonts/
+!/assets/js/
+/assets/js/pride.js
+!/assets/media/
+/assets/media/bestand/
+/assets/media/geigenhof/
+/assets/media/ls-reinraumplan.jpg
+/assets/media/team-susanne.jpg
+/assets/media/tr-flipchart.jpg
+/assets/media/tr-team-haende.jpg
