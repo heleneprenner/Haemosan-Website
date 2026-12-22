@@ -121,7 +121,7 @@
     const spec = [
       { k: "ls", href: "life-science.html", label: "Life Science", x: 64, y: 16, s: 170, d: 1 },
       { k: "it", href: "it.html", label: "IT", x: 86, y: 40, s: 140, d: .85 },
-      { k: "tr", href: "training.html", label: "Training", x: 68, y: 58, s: 120, d: .75 },
+      { k: "tr", href: "training.html", label: "Seminare", x: 68, y: 58, s: 120, d: .75 },
       { k: "gh", href: "gaeste.html", label: "Gäste & Räume", x: 90, y: 66, s: 104, d: .7 },
       { k: "dot", x: 52, y: 8, s: 52, d: .45 },
       { k: "none", x: 80, y: 10, s: 34, d: .3 },
