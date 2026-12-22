@@ -1019,3 +1019,11 @@ p, li { text-wrap: pretty; }
 
 /* IT-Hero: kompakter, näher an der Kopfzeile */
 .ai-hero { min-height: 0; justify-content: flex-start; padding-top: calc(122px + clamp(1.5rem, 4vw, 3rem)); padding-bottom: clamp(3rem, 6vw, 5rem); }
+
+/* Startseite-Kacheln: Lesbarkeit unabhängig von Bildbewegung */
+.panel-ls { --tint: 248,250,250; } .panel-ai { --tint: 249,250,251; } .panel-tr { --tint: 251,249,247; } .panel-gh { --tint: 249,250,247; }
+.panels .panel .media::after { background:
+  linear-gradient(180deg, rgba(var(--tint),.82) 0, rgba(var(--tint),.55) 9%, rgba(var(--tint),0) 20%),
+  linear-gradient(180deg, rgba(var(--tint),0) 30%, rgba(var(--tint),.72) 52%, rgba(var(--tint),.93) 68%, rgba(var(--tint),.97) 100%); }
+.panels .panel-body, .panels .panel-num { text-shadow: 0 0 1px rgba(var(--tint),.9), 0 0 14px rgba(var(--tint),.85), 0 0 28px rgba(var(--tint),.6); }
+.panels .panel p { opacity: 1; }
