@@ -971,3 +971,16 @@ p, li { text-wrap: pretty; }
 .kr-photo .media { aspect-ratio: 21 / 9; border-radius: 22px; }
 .kr-photo .media img { object-position: 50% 30%; }
 @media (max-width: 700px) { .kr-photo .media { aspect-ratio: 4 / 3; border-radius: 16px; } }
+
+/* ---------- Life Science: vier Leistungsfelder ---------- */
+.ls-fields { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(3rem, 5vw, 4.5rem) var(--gutter); }
+.ls-field { display: flex; flex-direction: column; }
+.ls-field .h2 { margin: 1rem 0 1.25rem; font-size: var(--step-2); max-width: 24ch; }
+.ls-list { list-style: none; padding: 0; margin: 1.5rem 0 2rem; }
+.ls-list li { position: relative; border-top: 1px solid var(--line); padding: .7rem 0 .7rem 1.4rem; color: var(--ink-2); }
+.ls-list li:last-child { border-bottom: 1px solid var(--line); }
+.ls-list li::before { content: ""; position: absolute; left: 0; top: 1.2rem; width: .5rem; height: .5rem; border-radius: 50%; background: var(--ls-accent); }
+.ls-field .media { margin-top: auto !important; }
+@media (max-width: 900px) { .ls-fields { grid-template-columns: 1fr; } }
+#leistungen .ls-cards { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 1000px) { #leistungen .ls-cards { grid-template-columns: 1fr; } }
