@@ -984,3 +984,16 @@ p, li { text-wrap: pretty; }
 @media (max-width: 900px) { .ls-fields { grid-template-columns: 1fr; } }
 #leistungen .ls-cards { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 1000px) { #leistungen .ls-cards { grid-template-columns: 1fr; } }
+
+/* ---------- IT: Tochter lovebyte.codes ---------- */
+.lb-band { display: grid; grid-template-columns: 5fr 6fr; gap: clamp(2rem, 5vw, 5rem); align-items: end; padding: clamp(2rem, 4vw, 3.5rem); border: 1px solid var(--line); border-radius: 22px; background: #fff; }
+.lb-logo { display: block; margin-top: 1.5rem; max-width: 340px; }
+.lb-logo img { display: block; width: 100%; height: auto; }
+.lb-claim { margin: 1.75rem 0 0; font-size: var(--step-2); font-weight: 650; letter-spacing: -0.02em; color: #3f454b; }
+.lb-claim span { color: #c8252f; }
+.lb-meta { margin: .6rem 0 0; font-size: .85rem; color: var(--ink-3); }
+.lb-btn { background: #c8252f; border-color: #c8252f; color: #fff; }
+.lb-btn:hover { background: #a91e27; border-color: #a91e27; color: #fff; }
+@media (max-width: 900px) { .lb-band { grid-template-columns: 1fr; align-items: start; } }
+#support .grid > div { min-width: 0; overflow-wrap: break-word; }
+@media (max-width: 700px) { #support .grid > div { grid-column: 1 / -1 !important; } }
