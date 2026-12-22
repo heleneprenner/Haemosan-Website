@@ -1011,3 +1011,8 @@ p, li { text-wrap: pretty; }
 .bt-seibert img { display: block; width: clamp(96px, 9vw, 120px); height: auto; }
 .bt-side { flex-direction: column; align-items: flex-start; gap: .6rem; }
 .bt-legal { margin: 0; display: flex; align-items: center; gap: .6rem; font-size: .9rem; color: var(--ink-2); white-space: nowrap; }
+
+/* Karriere: vier Bereiche */
+.kr-areas { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1100px) { .kr-areas { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .kr-areas { grid-template-columns: 1fr; } }
