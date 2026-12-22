@@ -1000,3 +1000,11 @@ p, li { text-wrap: pretty; }
 .bt-name { font-weight: 650; font-size: 1.2rem; letter-spacing: -0.01em; color: var(--ink); }
 .bt-share { font-size: .8rem; color: var(--ink-3); border: 1px solid var(--line); border-radius: 999px; padding: .2rem .6rem; white-space: nowrap; }
 @media (max-width: 600px) { .bt-list { flex-direction: column; align-items: flex-start; } }
+/* Beteiligungen mit kurzer Beschreibung */
+.bt-band { display: grid; grid-template-columns: auto 1fr auto; gap: clamp(1.25rem, 4vw, 3.5rem); align-items: start; padding: clamp(1.5rem, 3vw, 2.25rem); border: 1px solid var(--line); border-radius: 18px; background: #fff; }
+.bt-band .eyebrow { margin: .35rem 0 0; }
+.bt-head { display: flex; align-items: center; gap: .9rem; }
+.bt-text { margin: 1rem 0 0; color: var(--ink-2); max-width: 60ch; }
+.bt-main .lb-link { display: inline-block; margin: .9rem 0 0; }
+.bt-side { display: flex; align-items: center; gap: .9rem; padding-top: .35rem; }
+@media (max-width: 900px) { .bt-band { grid-template-columns: 1fr; } .bt-side { padding-top: 1rem; border-top: 1px solid var(--line); } }
