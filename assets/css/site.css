@@ -1048,3 +1048,20 @@ p, li { text-wrap: pretty; }
 .ls-how .ls-card h3 { font-size: var(--step-1, 1.35rem); }
 @media (min-width: 1001px) { .ls-how { grid-template-columns: repeat(4, 1fr); } }
 @media (max-width: 900px) { .ls-ref { grid-template-columns: 1fr; } }
+
+/* Life Science: Originaltexte (Dez. 2026) */
+.ls-title { font-size: clamp(2.6rem, 6vw, 5.6rem); line-height: 1; }
+.ls-head-wide { max-width: 62ch; }
+.ls-head-wide .lead, .ls-head-wide p { margin: 0; }
+.ls-3 { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 1000px) { .ls-3 { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .ls-3 { grid-template-columns: 1fr; } }
+.ls-how .ls-more, .ls-cards .ls-more { color: var(--ls-accent); font-weight: 600; text-decoration: none; }
+.ls-split-rev .media { order: 2; }
+.ls-contact { display: grid; gap: 1rem; margin: 2rem 0 0; }
+.ls-contact dt { font-family: var(--font-mono); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.ls-contact dd { margin: .25rem 0 0; }
+.ls-contact a { color: inherit; }
+@media (max-width: 900px) { .ls-split-rev .media { order: 0; } }
+.theme-ls #kontakt .hero-cols > * { min-width: 0; }
+.theme-ls #kontakt .h1 { font-size: clamp(2rem, 5.5vw, 4.5rem); overflow-wrap: break-word; hyphens: auto; }
