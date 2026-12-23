@@ -1030,21 +1030,3 @@ p, li { text-wrap: pretty; }
 @media (max-width: 900px) { .panels .panel .media::after { background:
   radial-gradient(ellipse 80% 9% at 0 0, rgba(var(--tint),.85), rgba(var(--tint),0) 100%),
   linear-gradient(180deg, rgba(var(--tint),0) 42%, rgba(var(--tint),.6) 56%, rgba(var(--tint),.88) 70%, rgba(var(--tint),.93) 100%); } }
-
-/* Life Science: Referenz, Arbeitsweise, Geschichte */
-.ls-list strong { color: var(--ink); font-weight: 650; }
-.ls-ref { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4.5rem); background: #fff; border: 1px solid var(--line); border-radius: 24px; padding: clamp(1.75rem, 4vw, 3.5rem); }
-.ls-ref-big { display: flex; align-items: baseline; flex-wrap: wrap; gap: .25em .4em; margin: 0; font-weight: 700; letter-spacing: -0.04em; line-height: .95; font-size: clamp(3.2rem, 8vw, 6.5rem); }
-.ls-ref-big span:first-child { color: var(--ink-3); font-size: .5em; }
-.ls-ref-big .arr { color: var(--ink-3); font-size: .45em; }
-.ls-ref-big span:last-child { color: var(--ls-accent); }
-.ls-ref-unit { margin: .5rem 0 1.5rem; font-family: var(--font-mono); font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
-.ls-ref-list { list-style: none; margin: 0; padding: 0; align-self: end; }
-.ls-ref-list li, .ls-time li { display: grid; grid-template-columns: 4.5rem 1fr; gap: 1rem; padding: 1rem 0; border-top: 1px solid var(--line); }
-.ls-ref-list li:last-child, .ls-time li:last-child { border-bottom: 1px solid var(--line); }
-.ls-ref-list .y, .ls-time .y { font-family: var(--font-mono); font-weight: 650; color: var(--ls-accent); padding-top: .15rem; }
-.ls-ref-list p, .ls-time p { margin: 0; color: var(--ink-2); }
-.ls-time { list-style: none; margin: 0; padding: 0; max-width: 56rem; }
-.ls-how .ls-card h3 { font-size: var(--step-1, 1.35rem); }
-@media (min-width: 1001px) { .ls-how { grid-template-columns: repeat(4, 1fr); } }
-@media (max-width: 900px) { .ls-ref { grid-template-columns: 1fr; } }
