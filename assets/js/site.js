@@ -216,7 +216,9 @@
     const box = document.createElement("div");
     box.className = "logo-switch";
     box.innerHTML = `<button type="button" class="lsw-pride" aria-pressed="false"><i aria-hidden="true"></i>Pride</button>`;
-    box.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; const m = b.getAttribute("aria-pressed") === "true" ? "alt" : "altpride"; apply(m); try { localStorage.setItem("hm-logo-v2", m); } catch (err) {} });
+    box.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; const m = b.getAttribute("aria-pressed") === "true" ? "alt" : "altpride"; try { localStorage.setItem("hm-logo-v2", m); } catch (err) {}
+      /* Ganze Seite neu laden, damit auch Hero-Bubbles und Scroll-Guide umschalten. ?pride= würde die Wahl überstimmen, daher entfernen. */
+      const u = new URL(location.href); u.searchParams.delete("pride"); location.replace(u.toString()); });
     document.body.appendChild(box);
   }
   apply(start);
