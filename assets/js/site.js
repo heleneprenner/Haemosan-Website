@@ -205,17 +205,18 @@
     if (mode === "alt" || mode === "altpride") { old(mode === "altpride"); document.documentElement.classList.add("logo-alt"); }
     if (mode === "altpride") document.documentElement.classList.add("pride");
     if (mode === "pride") { pride(); document.documentElement.classList.add("pride"); }
-    document.querySelectorAll(".logo-switch button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.m === mode)));
+    document.querySelectorAll(".logo-switch .lsw-pride").forEach(b => b.setAttribute("aria-pressed", String(mode === "altpride" || mode === "pride")));
   };
+  /* Nur noch ein Umschalter: altes Logo mit oder ohne Pride-Farben. */
   const q = new URLSearchParams(location.search).get("pride");
   let saved = null; try { saved = localStorage.getItem("hm-logo-v2"); } catch (e) {}
-  const start = q === "1" ? "pride" : q === "0" ? "neu" : saved || (new Date().getMonth() === 5 ? "altpride" : "alt");
+  if (saved === "pride") saved = "altpride"; else if (saved && saved !== "altpride") saved = "alt";
+  const start = q === "1" ? "altpride" : q === "0" ? "alt" : saved || (new Date().getMonth() === 5 ? "altpride" : "alt");
   if (logos.length && !document.body.classList.contains("no-logo-switch")) {
     const box = document.createElement("div");
     box.className = "logo-switch";
-    box.setAttribute("role", "group"); box.setAttribute("aria-label", "Logo-Variante");
-    box.innerHTML = `<span>Logo</span>` + [["alt", "Alt"], ["altpride", "Alt Pride"], ["neu", "Neu"], ["pride", "Pride"]].map(([m, t]) => `<button type="button" data-m="${m}">${t}</button>`).join("") + (location.pathname.endsWith("marken.html") ? "" : `<a class="lsw-more" href="marken.html">Marke →</a>`);
-    box.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; apply(b.dataset.m); try { localStorage.setItem("hm-logo-v2", b.dataset.m); } catch (err) {} });
+    box.innerHTML = `<button type="button" class="lsw-pride" aria-pressed="false"><i aria-hidden="true"></i>Pride</button>`;
+    box.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; const m = b.getAttribute("aria-pressed") === "true" ? "alt" : "altpride"; apply(m); try { localStorage.setItem("hm-logo-v2", m); } catch (err) {} });
     document.body.appendChild(box);
   }
   apply(start);

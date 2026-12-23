@@ -1065,3 +1065,7 @@ p, li { text-wrap: pretty; }
 @media (max-width: 900px) { .ls-split-rev .media { order: 0; } }
 .theme-ls #kontakt .hero-cols > * { min-width: 0; }
 .theme-ls #kontakt .h1 { font-size: clamp(2rem, 5.5vw, 4.5rem); overflow-wrap: break-word; hyphens: auto; }
+/* Logo-Schalter: nur noch Pride an/aus */
+.logo-switch .lsw-pride { display: inline-flex; align-items: center; gap: .5rem; }
+.logo-switch .lsw-pride i { width: 14px; height: 14px; border-radius: 50%; background: linear-gradient(#E40303 0 16.6%, #FF8C00 0 33.3%, #FFED00 0 50%, #008026 0 66.6%, #004DFF 0 83.3%, #750787 0); opacity: .45; transition: opacity .2s; }
+.logo-switch .lsw-pride[aria-pressed="true"] i { opacity: 1; box-shadow: 0 0 0 2px #fff; }
